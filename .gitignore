@@ -1,0 +1,4 @@
+build/
+gaussian_hierarchy.egg-info/
+*.egg-info/
+__pycache__/
